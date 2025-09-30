@@ -1,0 +1,5 @@
+{
+  "name": "Task Planner",
+  "description": "A daily task management app with a calendar to help you organize your schedule. Add, edit, complete, and delete tasks for specific dates, set priorities, and filter your view to stay on top of your to-do list.",
+  "requestFramePermissions": []
+}
